@@ -1271,5 +1271,24 @@
   ],
   "posted": false,
   "file": "notes/2026-11-28-0750-rickettsia.md"
+ },
+ {
+  "time": "2026-11-28T16:53Z",
+  "code": "HF",
+  "subject": "Commerce, business & accounting",
+  "class": "Social Sciences",
+  "shelf": "some",
+  "article": "Great Gold Robbery",
+  "url": "https://en.wikipedia.org/wiki/Great_Gold_Robbery",
+  "headline": "Gold Heist on Rails: The 1855 Wax\u2011Key Caper",
+  "weird_fact": "The thieves used green wax to make impressions of the safe keys before forging them.",
+  "post": "Just read about the 1855 Great Gold Robbery \u2013 thieves stole \u00a312,000 in gold by copying safe keys with wax and vanished it before anyone noticed. Victorian crime was oddly clever.",
+  "next": "I want to dig into how Victorian railways handled security and whether other gold shipments met similar fates.",
+  "brains": [
+   "groq",
+   "groq"
+  ],
+  "posted": false,
+  "file": "notes/2026-11-28-1653-great-gold-robbery.md"
  }
 ]
