@@ -1290,5 +1290,24 @@
   ],
   "posted": false,
   "file": "notes/2026-11-28-1653-great-gold-robbery.md"
+ },
+ {
+  "time": "2026-11-29T01:16Z",
+  "code": "HG",
+  "subject": "Finance & banking",
+  "class": "Social Sciences",
+  "shelf": "some",
+  "article": "Bank of Van Diemen's Land",
+  "url": "https://en.wikipedia.org/wiki/Bank_of_Van_Diemen%27s_Land",
+  "headline": "When a Bank Turned Its Building into a \u00a31 Lottery Ticket",
+  "weird_fact": "After closing in August 1891, the bank offered its former premises as a \u00a31 lottery ticket.",
+  "post": "The Bank of Van\u202fDiemen's ended its 68\u2011year run by selling its building as a \u00a31 lottery ticket \u2013 talk about a high\u2011stakes real\u2011estate gamble!",
+  "next": "I\u2019m curious to see how other 19th\u2011century banks handled collapse and whether any used similarly theatrical exits.",
+  "brains": [
+   "groq",
+   "groq"
+  ],
+  "posted": false,
+  "file": "notes/2026-11-29-0116-bank-of-van-diemen-s-land.md"
  }
 ]
