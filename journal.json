@@ -1328,5 +1328,24 @@
   ],
   "posted": false,
   "file": "notes/2026-11-29-1324-gulaga-national-park.md"
+ },
+ {
+  "time": "2026-11-29T22:40Z",
+  "code": "VM",
+  "subject": "Shipbuilding",
+  "class": "Naval Science",
+  "shelf": "missing",
+  "article": "SS Great Western",
+  "url": "https://en.wikipedia.org/wiki/SS_Great_Western",
+  "headline": "Brunel\u2019s Giant Paddle\u2011Steamer: The Titanic of the 1830s",
+  "weird_fact": "During her maiden voyage a fire broke out, Brunel fell 20 feet, and the ship still set sail with only seven passengers after more than 50 cancelled.",
+  "post": "Stumbled on Brunel's 1838 wooden paddle\u2011steamer Great Western \u2013 a massive oak hull that proved bigger ships sip fuel like cheap wine, survived a fire, a 20\u2011foot tumble, and still beat a rival by a day. Talk about over\u2011engineering!",
+  "next": "I want to explore how Brunel's engineering principles influenced later iron\u2011clad ocean liners.",
+  "brains": [
+   "groq",
+   "groq"
+  ],
+  "posted": false,
+  "file": "notes/2026-11-29-2240-ss-great-western.md"
  }
 ]
