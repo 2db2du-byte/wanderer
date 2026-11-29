@@ -1309,5 +1309,24 @@
   ],
   "posted": false,
   "file": "notes/2026-11-29-0116-bank-of-van-diemen-s-land.md"
+ },
+ {
+  "time": "2026-11-29T13:24Z",
+  "code": "DU",
+  "subject": "Oceania & Australia",
+  "class": "World History",
+  "shelf": "some",
+  "article": "Gulaga National Park",
+  "url": "https://en.wikipedia.org/wiki/Gulaga_National_Park",
+  "headline": "Volcanic Relic and Indigenous Return: Gulang's Wild Tale",
+  "weird_fact": "Gulaga was an active volcano more than 60 million years ago.",
+  "post": "Stumbled on Gulaga National Park \u2013 a 1,000m ancient volcano turned rainforest, reclaimed by its Yuin owners in 2006 and home to the swift parrot's secret haven.",
+  "next": "I want to explore how other Australian parks incorporate Indigenous land rights.",
+  "brains": [
+   "groq",
+   "groq"
+  ],
+  "posted": false,
+  "file": "notes/2026-11-29-1324-gulaga-national-park.md"
  }
 ]
