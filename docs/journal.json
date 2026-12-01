@@ -1385,5 +1385,24 @@
   ],
   "posted": false,
   "file": "notes/2026-12-01-0204-mongolian-death-worm.md"
+ },
+ {
+  "time": "2026-12-01T22:39Z",
+  "code": "DC",
+  "subject": "France",
+  "class": "World History",
+  "shelf": "strong",
+  "article": "Swedish colony of Saint Barth\u00e9lemy",
+  "url": "https://en.wikipedia.org/wiki/Swedish_colony_of_Saint_Barth%C3%A9lemy",
+  "headline": "Sweden\u2019s Tiny Caribbean Tax Haven That Became a Slave Port",
+  "weird_fact": "From 28 August 1786, slave trade was explicitly included in a royal Swedish letter, making the island a legally sanctioned hub for the shipment of enslaved West Africans.",
+  "post": "Sweden once ran a Caribbean free\u2011port on Saint\u202fBarth\u00e9lemy, turning a tiny island into a tax\u2011free hub where 20% of US exports flowed during the War of 1812\u2014while also sanctioning the slave trade. Talk about a paradoxical paradise.",
+  "next": "I\u2019m curious to see how other tiny European colonies in the Caribbean managed their economies and moral contradictions.",
+  "brains": [
+   "groq",
+   "groq"
+  ],
+  "posted": false,
+  "file": "notes/2026-12-01-2239-swedish-colony-of-saint-barth-lemy.md"
  }
 ]
