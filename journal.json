@@ -1442,5 +1442,24 @@
   ],
   "posted": false,
   "file": "notes/2026-12-04-0106-taxation-in-ancient-rome.md"
+ },
+ {
+  "time": "2026-12-04T13:53Z",
+  "code": "CS",
+  "subject": "Genealogy",
+  "class": "History's Helpers",
+  "shelf": "strong",
+  "article": "Ahnentafel",
+  "url": "https://en.wikipedia.org/wiki/Ahnentafel",
+  "headline": "Family Trees in Binary: The Ahnen\u2011Tafel Hack",
+  "weird_fact": "An ahnentafel list is sometimes called a \"Kekul\u00e9\" after the genealogist Stephan Kekul\u00e9 von Stradonitz.",
+  "post": "Just discovered the ahnentafel: a binary\u2011tree hack for genealogy where dad = 2\u00d7you, mum = 2\u00d7you+1. Turns family trees into simple numbers \u2013 perfect for plain\u2011text emails!",
+  "next": "I want to explore how modern software visualizes ahnentafel data as interactive family trees.",
+  "brains": [
+   "groq",
+   "groq"
+  ],
+  "posted": false,
+  "file": "notes/2026-12-04-1353-ahnentafel.md"
  }
 ]
