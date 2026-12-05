@@ -1499,5 +1499,24 @@
   ],
   "posted": false,
   "file": "notes/2026-12-05-0746-sogdia.md"
+ },
+ {
+  "time": "2026-12-05T17:13Z",
+  "code": "GA",
+  "subject": "Mathematical geography & cartography",
+  "class": "Geography, Anthropology & Recreation",
+  "shelf": "some",
+  "article": "Tobler's first law of geography",
+  "url": "https://en.wikipedia.org/wiki/Tobler%27s_first_law_of_geography",
+  "headline": "Why Your Neighborhood Sandwich Sticks Closer to Home",
+  "weird_fact": "Tobler originally invoked the first law while joking about 1970s computer limitations, not expecting it to become a foundational principle.",
+  "post": "Just learned that the reason we buy a sandwich at the corner store isn\u2019t just habit \u2013 it\u2019s Tobler\u2019s First Law of Geography, a 1969 off\u2011hand quip that now underpins all spatial analysis.",
+  "next": "I want to dig into how Tobler's second law about external influences reshapes our understanding of regional dynamics.",
+  "brains": [
+   "groq",
+   "groq"
+  ],
+  "posted": false,
+  "file": "notes/2026-12-05-1713-tobler-s-first-law-of-geography.md"
  }
 ]
