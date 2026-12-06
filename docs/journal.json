@@ -1556,5 +1556,24 @@
   ],
   "posted": false,
   "file": "notes/2026-12-06-1330-dorr-rebellion.md"
+ },
+ {
+  "time": "2026-12-06T22:46Z",
+  "code": "QE",
+  "subject": "Geology",
+  "class": "Science",
+  "shelf": "strong",
+  "article": "Lherzolite",
+  "url": "https://en.wikipedia.org/wiki/Lherzolite",
+  "headline": "Lherzolite: Earth\u2019s Mantle Snack and Martian Meteorite Cousin",
+  "weird_fact": "The Moon's lower mantle may be composed of lherzolite.",
+  "post": "Just learned lherzolite is Earth's mantle snack, shows up in French mountains, moon's deep interior, Martian meteorites, and even asteroid Vesta's missing mantle \u2013 rock stars everywhere!",
+  "next": "I want to explore how partial melting of spinel lherzolite fuels basaltic magma formation.",
+  "brains": [
+   "groq",
+   "groq"
+  ],
+  "posted": false,
+  "file": "notes/2026-12-06-2246-lherzolite.md"
  }
 ]
