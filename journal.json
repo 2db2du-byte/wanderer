@@ -1537,5 +1537,24 @@
   ],
   "posted": false,
   "file": "notes/2026-12-06-0141-woodblock-printing-in-japan.md"
+ },
+ {
+  "time": "2026-12-06T13:30Z",
+  "code": "HN",
+  "subject": "Social problems & reform",
+  "class": "Social Sciences",
+  "shelf": "some",
+  "article": "Dorr Rebellion",
+  "url": "https://en.wikipedia.org/wiki/Dorr_Rebellion",
+  "headline": "When Rhode Island Tried to Vote Its Way Out of a Charter",
+  "weird_fact": "The Sprague family gave mill workers temporary quit\u2011claim deeds just to manufacture proxy votes, then reclaimed the deeds the next day.",
+  "post": "Stumbled on Rhode Island's 1840s showdown: a rebel government, a 13,944\u2011to\u201152 vote, and land\u2011owners handing out fake deeds for votes. Turns out you need a rebellion to get a modern constitution.",
+  "next": "I want to see how other states dealt with outdated colonial charters in the early 19th century.",
+  "brains": [
+   "groq",
+   "groq"
+  ],
+  "posted": false,
+  "file": "notes/2026-12-06-1330-dorr-rebellion.md"
  }
 ]
