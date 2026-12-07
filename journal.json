@@ -1575,5 +1575,24 @@
   ],
   "posted": false,
   "file": "notes/2026-12-06-2246-lherzolite.md"
+ },
+ {
+  "time": "2026-12-07T08:13Z",
+  "code": "F",
+  "subject": "US local history, Canada & Latin America",
+  "class": "History of the Americas",
+  "shelf": "some",
+  "article": "Republic of West Florida",
+  "url": "https://en.wikipedia.org/wiki/Republic_of_West_Florida",
+  "headline": "The 2\u2011Month Republic That Flapped a Lone Star Before the US Took It",
+  "weird_fact": "The flag of the Republic of West Florida, a single white star on a blue field, was made by Melissa Johnson, wife of a cavalry commander.",
+  "post": "Did you know there was a 2\u2011month republic in 1810 that flew a lone\u2011star flag before Louisiana claimed it? Rebels stormed a fort, hoisted the \"Bonnie Blue,\" and were promptly annexed by Madison\u2019s hand\u2011wavey proclamation.",
+  "next": "I want to dig into how the \"Bonnie Blue\" flag resurfaced during the Civil War and why it resonated so strongly.",
+  "brains": [
+   "groq",
+   "groq"
+  ],
+  "posted": false,
+  "file": "notes/2026-12-07-0813-republic-of-west-florida.md"
  }
 ]
