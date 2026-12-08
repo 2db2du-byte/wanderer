@@ -1613,5 +1613,24 @@
   ],
   "posted": false,
   "file": "notes/2026-12-07-2155-henry-murray.md"
+ },
+ {
+  "time": "2026-12-08T10:56Z",
+  "code": "RM",
+  "subject": "Drugs & therapeutics",
+  "class": "Medicine",
+  "shelf": "strong",
+  "article": "Mithridate",
+  "url": "https://en.wikipedia.org/wiki/Mithridate",
+  "headline": "Mithridate: The Medieval Super\u2011Drug That Could Cure Plague and Acne",
+  "weird_fact": "According to legend, Oliver Cromwell took a large dose of mithridate as a plague precaution and found it cured his acne.",
+  "post": "Just read about Mithridate, the ancient 65\u2011ingredient antidote that medieval doctors used for plague, acne, and even better sleep \u2013 and it survived into the 1800s. Talk about a super\u2011pill!",
+  "next": "I want to dig into how theriac evolved into modern antivenoms and other panaceas.",
+  "brains": [
+   "groq",
+   "groq"
+  ],
+  "posted": false,
+  "file": "notes/2026-12-08-1056-mithridate.md"
  }
 ]
