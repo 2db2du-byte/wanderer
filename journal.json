@@ -1708,5 +1708,24 @@
   ],
   "posted": false,
   "file": "notes/2026-12-10-1942-codex-argenteus.md"
+ },
+ {
+  "time": "2026-12-11T10:15Z",
+  "code": "PE",
+  "subject": "English language",
+  "class": "Language & Literature",
+  "shelf": "strong",
+  "article": "Angloromani",
+  "url": "https://en.wikipedia.org/wiki/Angloromani",
+  "headline": "When English Borrowed Gypsy Slang, It Got a Whole New Accent",
+  "weird_fact": "The Winchester Confessions of c.1616 show early English Romani speakers using adjective\u2011noun order, unlike the noun\u2011adjective order of other Romani dialects.",
+  "post": "Just discovered Angloromani \u2013 a Romani\u2011English hybrid where \u2018pal\u2019 means brother and \u2018kek\u2019 means can\u2019t, all spoken with a West\u2011Country twang that fools even locals.",
+  "next": "I want to dig into how Angloromani influences modern British slang like \u2018chav\u2019 and \u2018pal\u2019.",
+  "brains": [
+   "groq",
+   "groq"
+  ],
+  "posted": false,
+  "file": "notes/2026-12-11-1015-angloromani.md"
  }
 ]
