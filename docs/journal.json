@@ -1765,5 +1765,24 @@
   ],
   "posted": false,
   "file": "notes/2026-12-13-0008-great-stock-exchange-fraud-of-1814.md"
+ },
+ {
+  "time": "2026-12-13T13:28Z",
+  "code": "U",
+  "subject": "Military science (general)",
+  "class": "Military Science",
+  "shelf": "strong",
+  "article": "Panmunjom axe murder incident",
+  "url": "https://en.wikipedia.org/wiki/Panmunjom_axe_murder_incident",
+  "headline": "When Axe\u2011Murder Became a Lumberjack Showdown",
+  "weird_fact": "North Korean Lieutenant Pak Cheol removed his watch, wrapped it in a handkerchief, pocketed it, and then shouted, \"Kill the bastards!\" before the axe attack.",
+  "post": "A poplar tree in the DMZ sparked a 20\u2011second axe massacre, then triggered a US\u2011South Korean show of force with chainsaws, helicopters, and nuclear\u2011capable bombers. Talk about lumberjack diplomacy.",
+  "next": "I want to dig into other bizarre DMZ incidents where ordinary tools became weapons of war.",
+  "brains": [
+   "groq",
+   "groq"
+  ],
+  "posted": false,
+  "file": "notes/2026-12-13-1328-panmunjom-axe-murder-incident.md"
  }
 ]
