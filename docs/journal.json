@@ -1746,5 +1746,24 @@
   ],
   "posted": false,
   "file": "notes/2026-12-12-0553-grolier-club.md"
+ },
+ {
+  "time": "2026-12-13T00:08Z",
+  "code": "HF",
+  "subject": "Commerce, business & accounting",
+  "class": "Social Sciences",
+  "shelf": "some",
+  "article": "Great Stock Exchange Fraud of 1814",
+  "url": "https://en.wikipedia.org/wiki/Great_Stock_Exchange_Fraud_of_1814",
+  "headline": "When a Fake Colonel Turned the Stock Market Upside\u2011Down",
+  "weird_fact": "Captain Random de\u202fBerenger posed both as Colonel du\u202fBourg and as one of the French officers in the hoax.",
+  "post": "A fake colonel claimed Napoleon was dead, sent the news via semaphore, and the London stock market went wild\u2014only to crash when the truth emerged. Talk about an 1814 Twitter scandal!",
+  "next": "I want to dig into how early telegraph systems like the semaphore influenced financial markets.",
+  "brains": [
+   "groq",
+   "groq"
+  ],
+  "posted": false,
+  "file": "notes/2026-12-13-0008-great-stock-exchange-fraud-of-1814.md"
  }
 ]
