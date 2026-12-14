@@ -1784,5 +1784,24 @@
   ],
   "posted": false,
   "file": "notes/2026-12-13-1328-panmunjom-axe-murder-incident.md"
+ },
+ {
+  "time": "2026-12-14T06:26Z",
+  "code": "DE",
+  "subject": "Ancient Greece & Rome",
+  "class": "World History",
+  "shelf": "some",
+  "article": "Antikythera mechanism",
+  "url": "https://en.wikipedia.org/wiki/Antikythera_mechanism",
+  "headline": "The Ancient Greek Gadget That Outsmarted the Middle Ages",
+  "weird_fact": "The bronze of the mechanism had turned into atacamite, which cracked and shrank when it was brought up from the sea, altering the dimensions of the pieces.",
+  "post": "Just learned the Greeks built a 35\u2011gear bronze computer in 200\u202fBC that could predict eclipses and Olympic cycles \u2013 then vanished for 1,500 years. Talk about an ancient tech blackout!",
+  "next": "I want to dive into how Hipparchus' lunar theory was mathematically encoded into the gear ratios.",
+  "brains": [
+   "groq",
+   "groq"
+  ],
+  "posted": false,
+  "file": "notes/2026-12-14-0626-antikythera-mechanism.md"
  }
 ]
