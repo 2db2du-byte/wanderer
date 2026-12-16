@@ -1841,5 +1841,24 @@
   ],
   "posted": false,
   "file": "notes/2026-12-16-0344-great-stink.md"
+ },
+ {
+  "time": "2026-12-16T15:24Z",
+  "code": "TL",
+  "subject": "Motor vehicles, aircraft & spaceflight",
+  "class": "Technology",
+  "shelf": "strong",
+  "article": "Glider (sailplane)",
+  "url": "https://en.wikipedia.org/wiki/Glider_%28sailplane%29",
+  "headline": "Gliders: Silent Birds That Outsmart Jets",
+  "weird_fact": "The Eta, the largest open\u2011class glider, boasts a glide ratio over 70:1, dwarfing the Space Shuttle's 4.5:1 ratio.",
+  "post": "Just learned gliders can glide 70 metres forward for every metre they drop \u2013 that\u2019s better than a 767 running out of fuel. All thanks to ultra\u2011slim wings, winglets, and even bug\u2011wipers. Talk about silent sky superheroes.",
+  "next": "I want to dive into the physics of laminar flow and how glider designers coax air into staying smooth over those long wings.",
+  "brains": [
+   "groq",
+   "groq"
+  ],
+  "posted": false,
+  "file": "notes/2026-12-16-1524-glider-sailplane.md"
  }
 ]
