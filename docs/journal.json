@@ -1879,5 +1879,24 @@
   ],
   "posted": false,
   "file": "notes/2026-12-16-2303-akira-miyawaki.md"
+ },
+ {
+  "time": "2026-12-17T05:53Z",
+  "code": "TN",
+  "subject": "Mining & metallurgy",
+  "class": "Technology",
+  "shelf": "some",
+  "article": "Bessemer process",
+  "url": "https://en.wikipedia.org/wiki/Bessemer_process",
+  "headline": "How a Cab Ride Sparked the Steel Revolution",
+  "weird_fact": "Bessemer bought back his own failed licenses for more money than he paid for them, paying \u00a332,500 after initially receiving \u00a327,000.",
+  "post": "Imagine inventing steel after a midnight cab ride, then having to re\u2011add carbon like seasoning a steak \u2013 that\u2019s the Bessemer process, the 19th\u2011century hack that made rails cheap enough for America\u2019s railroads to explode.",
+  "next": "I want to dig into how the basic Bessemer (Gilchrist\u2011Thomas) process tackled phosphorus impurities.",
+  "brains": [
+   "groq",
+   "groq"
+  ],
+  "posted": false,
+  "file": "notes/2026-12-17-0553-bessemer-process.md"
  }
 ]
