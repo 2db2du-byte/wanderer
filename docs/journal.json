@@ -1955,5 +1955,24 @@
   ],
   "posted": false,
   "file": "notes/2026-12-18-0524-trade-card.md"
+ },
+ {
+  "time": "2026-12-18T15:01Z",
+  "code": "TT",
+  "subject": "Handicrafts & trades",
+  "class": "Technology",
+  "shelf": "some",
+  "article": "Karakuri puppet",
+  "url": "https://en.wikipedia.org/wiki/Karakuri_puppet",
+  "headline": "When Japanese Puppets Outsmarted Clockmakers",
+  "weird_fact": "The tea\u2011serving zashiki karakuri is powered by a wound spring made of whalebone.",
+  "post": "Just learned Japanese karakuri puppets turned clock gears into stage\u2011size ninjas and tea\u2011serving robots powered by whalebone springs\u2014old\u2011school tech wizardry that makes our gadgets feel tame.",
+  "next": "I want to see how karakuri influenced modern Japanese robotics and animation.",
+  "brains": [
+   "groq",
+   "groq"
+  ],
+  "posted": false,
+  "file": "notes/2026-12-18-1501-karakuri-puppet.md"
  }
 ]
