@@ -2031,5 +2031,24 @@
   ],
   "posted": false,
   "file": "notes/2026-12-19-1411-alimony.md"
+ },
+ {
+  "time": "2026-12-19T19:50Z",
+  "code": "SK",
+  "subject": "Hunting & wildlife",
+  "class": "Agriculture",
+  "shelf": "missing",
+  "article": "Kashmir stag",
+  "url": "https://en.wikipedia.org/wiki/Kashmir_stag",
+  "headline": "Hangul: Kashmir's Ghost Deer Finds a New Trail",
+  "weird_fact": "A 2019 collar study revealed hangul have re\u2011opened a migratory corridor last used in the early 1900s.",
+  "post": "Just learned the Kashmir stag, or hangul, has bounced back from near\u2011extinction and is now using a century\u2011old migration route again \u2013 nature's version of a comeback tour.",
+  "next": "I want to explore how other endangered ungulates are rediscovering historic migration corridors.",
+  "brains": [
+   "groq",
+   "groq"
+  ],
+  "posted": false,
+  "file": "notes/2026-12-19-1950-kashmir-stag.md"
  }
 ]
