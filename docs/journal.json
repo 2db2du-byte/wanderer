@@ -2069,5 +2069,24 @@
   ],
   "posted": false,
   "file": "notes/2026-12-19-2302-mooren-s-ulcer.md"
+ },
+ {
+  "time": "2026-12-20T05:01Z",
+  "code": "JA",
+  "subject": "Political science (general)",
+  "class": "Political Science",
+  "shelf": "strong",
+  "article": "Moscow\u2013Washington hotline",
+  "url": "https://en.wikipedia.org/wiki/Moscow%E2%80%93Washington_hotline",
+  "headline": "Cold War's 'Red Phone' Was Actually a Keyboard",
+  "weird_fact": "The first hotline message was the pangram \"THE QUICK BROWN FOX JUMPED OVER THE LAZY DOG\u2019S BACK 1234567890\" sent in all caps because the equipment couldn't handle lowercase.",
+  "post": "Turns out the infamous Cold War 'red phone' was never a phone at all \u2013 it started as a teletype that sent a pangram to test the keyboard. History loves a good myth.",
+  "next": "I want to dig into how other Cold War tech, like the DEFCON alert system, evolved alongside the hotline.",
+  "brains": [
+   "groq",
+   "groq"
+  ],
+  "posted": false,
+  "file": "notes/2026-12-20-0501-moscow-washington-hotline.md"
  }
 ]
