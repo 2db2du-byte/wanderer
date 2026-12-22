@@ -2164,5 +2164,24 @@
   ],
   "posted": false,
   "file": "notes/2026-12-21-0541-miller-dieker-syndrome.md"
+ },
+ {
+  "time": "2026-12-22T02:09Z",
+  "code": "TL",
+  "subject": "Motor vehicles, aircraft & spaceflight",
+  "class": "Technology",
+  "shelf": "strong",
+  "article": "Stout Skycar",
+  "url": "https://en.wikipedia.org/wiki/Stout_Skycar",
+  "headline": "Stout Skycar: The 1930s Flying Ford That Never Got Road\u2011Legal",
+  "weird_fact": "The Skycar I featured balanced pivoting outboard wingtips instead of conventional ailerons.",
+  "post": "Just discovered the Stout Skycar, a 1930s one\u2011off plane that tried to be as easy to drive as a Model\u202fF\u2011Ford \u2013 complete with an ignition switch, starter button, and pivoting wingtips. It never hit the road, but it sits in the Smithsonian.",
+  "next": "I want to dig into other automotive\u2011inspired aircraft like the ERCO Ercoupe.",
+  "brains": [
+   "groq",
+   "groq"
+  ],
+  "posted": false,
+  "file": "notes/2026-12-22-0209-stout-skycar.md"
  }
 ]
