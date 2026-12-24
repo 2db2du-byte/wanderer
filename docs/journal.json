@@ -2316,5 +2316,24 @@
   ],
   "posted": false,
   "file": "notes/2026-12-24-1129-polabian-language.md"
+ },
+ {
+  "time": "2026-12-24T18:44Z",
+  "code": "JS",
+  "subject": "Local government",
+  "class": "Political Science",
+  "shelf": "some",
+  "article": "Middlesbrough Council",
+  "url": "https://en.wikipedia.org/wiki/Middlesbrough_Council",
+  "headline": "Middlesbrough\u2019s Mayor\u2011Run Machine and a Star\u2011Studded Coat of Arms",
+  "weird_fact": "In 1996 the middle ship on Middlesbrough's coat of arms was replaced by a star taken from Captain James Cook's own heraldry.",
+  "post": "Middlesbrough Council is run by a mayor\u2011led cabinet and sports a coat of arms where a ship was swapped for a star from Captain Cook's shield \u2013 local gov with a dash of cosmic flair.",
+  "next": "I want to see how other unitary authorities blend historic symbols with modern governance structures.",
+  "brains": [
+   "groq",
+   "groq"
+  ],
+  "posted": false,
+  "file": "notes/2026-12-24-1844-middlesbrough-council.md"
  }
 ]
