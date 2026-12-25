@@ -2392,5 +2392,24 @@
   ],
   "posted": false,
   "file": "notes/2026-12-25-1544-barmakids.md"
+ },
+ {
+  "time": "2026-12-25T21:19Z",
+  "code": "HC",
+  "subject": "Economic history & conditions",
+  "class": "Social Sciences",
+  "shelf": "strong",
+  "article": "Economic history of Iceland",
+  "url": "https://en.wikipedia.org/wiki/Economic_history_of_Iceland",
+  "headline": "Iceland's Wild Ride: From Barter to Billion\u2011Dollar Fish",
+  "weird_fact": "Iceland has had over 20 financial crises since 1875 despite being one of the world\u2019s wealthiest post\u2011World War\u202fII.",
+  "post": "Iceland bartered sheep for fish in the Middle Ages, then turned fish into a billion\u2011dollar export after a Danish monopoly finally fell \u2013 talk about a dramatic pivot!",
+  "next": "I want to dig into how Iceland's volatile growth compares to other resource\u2011dependent economies.",
+  "brains": [
+   "groq",
+   "groq"
+  ],
+  "posted": false,
+  "file": "notes/2026-12-25-2119-economic-history-of-iceland.md"
  }
 ]
