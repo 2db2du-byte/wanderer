@@ -2430,5 +2430,24 @@
   ],
   "posted": false,
   "file": "notes/2026-12-26-0553-enlightenment.md"
+ },
+ {
+  "time": "2026-12-26T14:54Z",
+  "code": "CT",
+  "subject": "Biography",
+  "class": "History's Helpers",
+  "shelf": "some",
+  "article": "Miriam Ben-Porat",
+  "url": "https://en.wikipedia.org/wiki/Miriam_Ben-Porat",
+  "headline": "Miriam Ben-Porat: Israel\u2019s First Female Supreme Court Justice Who Got Boycotted",
+  "weird_fact": "Miriam Ben-Porat's Supreme Court swearing\u2011in ceremony was boycotted by the Israeli Bar Association.",
+  "post": "Just learned about Miriam Ben-Porat, Israel's first female Supreme Court justice who survived a Holocaust\u2011torn family, got boycotted at her swearing\u2011in, and later fired ministers, stopped Sharon's apartment deal, and won an Israel Prize.",
+  "next": "I want to dig into the history of Israel's State Comptroller office and its impact on government transparency.",
+  "brains": [
+   "groq",
+   "groq"
+  ],
+  "posted": false,
+  "file": "notes/2026-12-26-1454-miriam-ben-porat.md"
  }
 ]
