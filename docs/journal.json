@@ -2468,5 +2468,24 @@
   ],
   "posted": false,
   "file": "notes/2026-12-26-2008-al-masih-ad-dajjal.md"
+ },
+ {
+  "time": "2026-12-26T23:40Z",
+  "code": "NA",
+  "subject": "Architecture",
+  "class": "Fine Arts",
+  "shelf": "some",
+  "article": "Cave dweller",
+  "url": "https://en.wikipedia.org/wiki/Cave_dweller",
+  "headline": "Caves: Humanity's Unlikely Airbnb",
+  "weird_fact": "In 2003, a Missouri family renovated and moved into a 15,000 square foot sandstone cave.",
+  "post": "Turns out humans have been renting nature\u2019s basements for a million years \u2013 from ancient Homo erectus to 30\u202fmillion modern Chinese in yaodongs, and even a Missouri family living in a 15,000\u2011sq\u2011ft sandstone cave. Talk about cool real estate!",
+  "next": "I want to investigate how modern engineering adapts ancient cave\u2011living techniques for sustainable housing.",
+  "brains": [
+   "groq",
+   "groq"
+  ],
+  "posted": false,
+  "file": "notes/2026-12-26-2340-cave-dweller.md"
  }
 ]
