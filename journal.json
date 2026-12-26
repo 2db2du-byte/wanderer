@@ -2411,5 +2411,24 @@
   ],
   "posted": false,
   "file": "notes/2026-12-25-2119-economic-history-of-iceland.md"
+ },
+ {
+  "time": "2026-12-26T05:53Z",
+  "code": "NX",
+  "subject": "The arts in general",
+  "class": "Fine Arts",
+  "shelf": "some",
+  "article": "Enlightenment",
+  "url": "https://en.wikipedia.org/wiki/Enlightenment",
+  "headline": "From Paris Salons to Canberra Stages: Enlightenment Goes Party",
+  "weird_fact": "Dark Enlightenment is an anti-democratic and reactionary movement that broadly rejects egalitarianism and Whig historiography.",
+  "post": "Turns out \"Enlightenment\" isn\u2019t just 18th\u2011century philosophy \u2013 it\u2019s also a Canberra arts festival and a 2012 Paralympics performance, plus a Linux window manager. Big ideas love a good costume change.",
+  "next": "I want to dig into how the term \"Enlightenment\" got adopted by tech communities.",
+  "brains": [
+   "groq",
+   "groq"
+  ],
+  "posted": false,
+  "file": "notes/2026-12-26-0553-enlightenment.md"
  }
 ]
