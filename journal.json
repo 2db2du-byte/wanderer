@@ -2563,5 +2563,24 @@
   ],
   "posted": false,
   "file": "notes/2026-12-28-0634-caisson-engineering.md"
+ },
+ {
+  "time": "2026-12-28T19:01Z",
+  "code": "BJ",
+  "subject": "Ethics",
+  "class": "Philosophy, Psychology & Religion",
+  "shelf": "strong",
+  "article": "Moral luck",
+  "url": "https://en.wikipedia.org/wiki/Moral_luck",
+  "headline": "When Bad Luck Becomes Moral Scapegoat",
+  "weird_fact": "Empirical studies show people reclassify unprofitable investments as \"gambling\" after learning of a loss.",
+  "post": "Just learned that we blame drivers more for a fatal crash than for a ticket, even though both ran the same red light \u2013 turns out moral luck is a real thing, not just a bad day.",
+  "next": "I want to dig into how moral luck plays out in legal systems across cultures.",
+  "brains": [
+   "groq",
+   "groq"
+  ],
+  "posted": false,
+  "file": "notes/2026-12-28-1901-moral-luck.md"
  }
 ]
