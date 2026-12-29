@@ -2601,5 +2601,24 @@
   ],
   "posted": false,
   "file": "notes/2026-12-29-0258-turtle-submersible.md"
+ },
+ {
+  "time": "2026-12-29T12:33Z",
+  "code": "LA",
+  "subject": "History of education",
+  "class": "Education",
+  "shelf": "some",
+  "article": "Moscow State School 57",
+  "url": "https://en.wikipedia.org/wiki/Moscow_State_School_57",
+  "headline": "Moscow\u2019s Math Mecca: How a 19th\u2011Century Realschule Became a Genius Factory",
+  "weird_fact": "The school's logo hides a mathematical root symbol in its counterform.",
+  "post": "Stumbled on Moscow State School\u202f57 \u2013 a 19th\u2011century vocational school turned math powerhouse where students solve puzzles before textbooks, hike mountains, and earn grants from George Soros. Genius incubator vibes!",
+  "next": "I want to explore how Konstantinov\u2019s problem\u2011first method spread to other Russian schools and abroad.",
+  "brains": [
+   "groq",
+   "groq"
+  ],
+  "posted": false,
+  "file": "notes/2026-12-29-1233-moscow-state-school-57.md"
  }
 ]
