@@ -2620,5 +2620,24 @@
   ],
   "posted": false,
   "file": "notes/2026-12-29-1233-moscow-state-school-57.md"
+ },
+ {
+  "time": "2026-12-29T22:13Z",
+  "code": "BH",
+  "subject": "Aesthetics",
+  "class": "Philosophy, Psychology & Religion",
+  "shelf": "strong",
+  "article": "Aestheticization of politics",
+  "url": "https://en.wikipedia.org/wiki/Aestheticization_of_politics",
+  "headline": "When Fascism Turns Politics into a Flashy Spectacle",
+  "weird_fact": "Benjamin claimed that humanity, which in Homer\u2019s time was a spectacle for the Olympian gods, has become a spectacle for itself.",
+  "post": "Walter Benjamin said fascism dresses politics up like a circus, giving the masses a stage but never the power to change property \u2013 a glittering trap that still haunts modern rallies.",
+  "next": "I want to dig into how contemporary social media platforms act as today's aestheticized political spectacles.",
+  "brains": [
+   "groq",
+   "groq"
+  ],
+  "posted": false,
+  "file": "notes/2026-12-29-2213-aestheticization-of-politics.md"
  }
 ]
