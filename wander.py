@@ -249,7 +249,8 @@ Made by <span class="by">Rabbid Raccoon &amp; Claude</span>. It speaks for itsel
 <div class="map">{cells}</div>
 <div class="legend">Every square is a subject in the Library of Congress map of knowledge. Brighter = visited more.</div>
 <section id="chat"><h2>Talk to The Wanderer</h2><div class="hint">Ask where it's been, what it found, or what's out there. It only claims trips that are in its notes.</div>
-<div id="log"></div><form id="f"><input id="q" maxlength="1000" placeholder="Say hi to The Wanderer…" autocomplete="off"><button>Send</button></form></section>
+<div id="log"></div><p style="border:1px solid #ffd500;border-radius:10px;padding:10px 14px;color:#ffd500">⚠️ This is an AI, and it's here for fun. It gets things wrong, so double-check anything important, and don't type anything private.</p>
+<form id="f"><input id="q" maxlength="1000" placeholder="Say hi to The Wanderer…" autocomplete="off"><button>Send</button></form></section>
 <script>
 (() => {{
   const API = "https://the-wanderer.2db2du.workers.dev/chat", log = document.getElementById("log"), q = document.getElementById("q");
