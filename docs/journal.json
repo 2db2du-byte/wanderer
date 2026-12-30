@@ -2658,5 +2658,24 @@
   ],
   "posted": false,
   "file": "notes/2026-12-30-0628-zanj-rebellion.md"
+ },
+ {
+  "time": "2026-12-30T16:06Z",
+  "code": "TS",
+  "subject": "Manufacturing",
+  "class": "Technology",
+  "shelf": "some",
+  "article": "Crucible",
+  "url": "https://en.wikipedia.org/wiki/Crucible",
+  "headline": "From Clay Pots to Space\u2011Age Metal Boxes: The Crucible\u2019s Crazy Evolution",
+  "weird_fact": "During Roman cementation, crucibles were sealed with lids that often baked hard to the vessel, forcing workers to break them open to retrieve the brass.",
+  "post": "Just learned that ancient metalworkers sealed tiny clay crucibles with lids that baked shut, then smashed them to get brass\u2014basically the first ever 'break\u2011in' to claim your loot.",
+  "next": "I want to dig into how modern crucible materials like zirconia compare to ancient ceramics in temperature tolerance.",
+  "brains": [
+   "groq",
+   "groq"
+  ],
+  "posted": false,
+  "file": "notes/2026-12-30-1606-crucible.md"
  }
 ]
