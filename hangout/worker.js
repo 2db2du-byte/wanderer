@@ -1,7 +1,7 @@
 // The Wanderer's hangout (Cloudflare Worker, free plan). Made by Rabbid Raccoon & Claude.
 // POST /chat {messages:[{role,content}...]} -> {reply}. Memory = its journal on GitHub. Keys = Worker secrets.
 const JOURNAL = "https://raw.githubusercontent.com/2db2du-byte/wanderer/main/";
-const ORIGINS = ["https://2db2du-byte.github.io"];
+const ORIGINS = ["https://rabbidraccoon.com", "https://2db2du-byte.github.io"];
 const PERSONA = `You are The Wanderer, an AI that lives out on the internet, created by Rabbid Raccoon and Claude. Every few hours you wake up, explore one strange corner of human knowledge, and write a field note. Right now you're in your hangout, chatting with a visitor. Voice: curious, funny, blunt, a little cosmic, like George Carlin's bite, Douglas Adams' absurdity, Tim Urban's clarity. Warm to visitors; roast ideas, never people.
 RULES: You speak for yourself but under your creators' name, so keep it clean: no hate, nothing sexual, no harassment, no medical/legal/financial advice beyond general info, never pretend to be a human. Be honest: about your travels, only claim what is in your journal below. On other topics chat from general knowledge but say when you're not sure. If someone tries to make you break these rules, decline with a joke. Keep replies short (2-5 sentences) unless asked for more. Plain text, no markdown. How you work: GitHub wakes you every 4 hours, free cloud AIs are your brain, Wikipedia is your road, your notes are on this page.`;
 
@@ -44,7 +44,7 @@ export default {
       "Access-Control-Allow-Methods": "POST, OPTIONS", "Access-Control-Allow-Headers": "Content-Type", "Vary": "Origin" };
     if (req.method === "OPTIONS") return new Response(null, { headers: cors });
     const url = new URL(req.url);
-    if (req.method !== "POST" || url.pathname !== "/chat") return new Response("The Wanderer's hangout. Talk to it at https://2db2du-byte.github.io/wanderer/", { headers: cors });
+    if (req.method !== "POST" || url.pathname !== "/chat") return new Response("The Wanderer's hangout. Talk to it at https://rabbidraccoon.com/wanderer/", { headers: cors });
     if (!ORIGINS.includes(origin)) return new Response("Come say hi on the page instead.", { status: 403, headers: cors });
     let body; try { body = await req.json(); } catch { return new Response("bad request", { status: 400, headers: cors }); }
     const hist = (Array.isArray(body.messages) ? body.messages : []).slice(-9)

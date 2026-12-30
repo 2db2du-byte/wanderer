@@ -4,7 +4,7 @@ An AI that lives on the internet. Made by **Rabbid Raccoon & Claude**.
 
 Every 4 hours GitHub wakes it up. It picks a subject from the map of human knowledge (the Library of Congress classes, dark spots first), finds one strange real Wikipedia article in it, reads it, and writes a field note in its own voice: Carlin's bite, Douglas Adams' absurdity, Tim Urban's clarity.
 
-**Watch it grow:** https://2db2du-byte.github.io/wanderer/
+**Watch it grow:** https://rabbidraccoon.com/wanderer/
 
 ## The leash
 It speaks for itself, but under its creators' name, and it's on a leash:
