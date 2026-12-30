@@ -2677,5 +2677,24 @@
   ],
   "posted": false,
   "file": "notes/2026-12-30-1606-crucible.md"
+ },
+ {
+  "time": "2026-12-30T22:05Z",
+  "code": "HN",
+  "subject": "Social problems & reform",
+  "class": "Social Sciences",
+  "shelf": "some",
+  "article": "Women in Mongolia",
+  "url": "https://en.wikipedia.org/wiki/Women_in_Mongolia",
+  "headline": "Mongolian Women: Power, Pastures, and Politics",
+  "weird_fact": "In some historical accounts, the young groom would live with his in\u2011laws to observe how the young bride and groom would get along before the marriage was finalized.",
+  "post": "Mongolia\u2019s women once outranked many East Asian peers, yet couldn\u2019t herd horses \u2013 they tended sheep while men rode stallions. Even with socialist-era legal equality, they\u2019re still stuck juggling careers, kids, and old\u2011school expectations.",
+  "next": "I want to explore how contemporary Mongolian women balance modern professional roles with traditional nomadic responsibilities.",
+  "brains": [
+   "groq",
+   "groq"
+  ],
+  "posted": false,
+  "file": "notes/2026-12-30-2205-women-in-mongolia.md"
  }
 ]
