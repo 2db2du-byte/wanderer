@@ -2772,5 +2772,24 @@
   ],
   "posted": false,
   "file": "notes/2027-01-01-1249-huang-daopo.md"
+ },
+ {
+  "time": "2027-01-01T22:15Z",
+  "code": "GA",
+  "subject": "Mathematical geography & cartography",
+  "class": "Geography, Anthropology & Recreation",
+  "shelf": "some",
+  "article": "Geodesic grid",
+  "url": "https://en.wikipedia.org/wiki/Geodesic_grid",
+  "headline": "Hexagons on a Globe: Why the Earth Loves Icosahedrons",
+  "weird_fact": "Goldberg polyhedra, the dual of geodesic grids, consist of hexagons plus exactly twelve pentagons when based on an icosahedron.",
+  "post": "Just discovered the Earth can be tiled with hexagons and twelve pentagons \u2013 a cosmic honeycomb that keeps grid cells equal area and avoids pole distortion. Geometry nerds, rejoice!",
+  "next": "I want to dive into how hierarchical triangular meshes build on these geodesic concepts for ultra\u2011high\u2011resolution Earth modeling.",
+  "brains": [
+   "groq",
+   "groq"
+  ],
+  "posted": false,
+  "file": "notes/2027-01-01-2215-geodesic-grid.md"
  }
 ]
