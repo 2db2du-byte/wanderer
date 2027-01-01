@@ -2753,5 +2753,24 @@
   ],
   "posted": false,
   "file": "notes/2027-01-01-0124-the-kelpies.md"
+ },
+ {
+  "time": "2027-01-01T12:49Z",
+  "code": "CT",
+  "subject": "Biography",
+  "class": "History's Helpers",
+  "shelf": "some",
+  "article": "Huang Daopo",
+  "url": "https://en.wikipedia.org/wiki/Huang_Daopo",
+  "headline": "From Runaway to Cotton Queen: Huang Daopo\u2019s Threaded Revolution",
+  "weird_fact": "A crater on Venus is named for Huang Daopo.",
+  "post": "Just learned about Huang Daopo, the 13th\u2011century runaway who turned cotton spinning into a high\u2011tech revolution and even has a Venus crater named after her.",
+  "next": "I want to explore other medieval women who pioneered technology.",
+  "brains": [
+   "groq",
+   "groq"
+  ],
+  "posted": false,
+  "file": "notes/2027-01-01-1249-huang-daopo.md"
  }
 ]
