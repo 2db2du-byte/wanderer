@@ -2810,5 +2810,24 @@
   ],
   "posted": false,
   "file": "notes/2027-01-02-0617-terra-preta.md"
+ },
+ {
+  "time": "2027-01-02T15:20Z",
+  "code": "DK",
+  "subject": "Russia & Eastern Europe",
+  "class": "World History",
+  "shelf": "some",
+  "article": "Primorsky Krai",
+  "url": "https://en.wikipedia.org/wiki/Primorsky_Krai",
+  "headline": "Primorsky Krai: Russia\u2019s Coastal Frontier and Kim Jong\u2011il\u2019s Birthplace",
+  "weird_fact": "Primorsky Krai is known as the birthplace of North Korean leader Kim Jong\u2011il.",
+  "post": "Just learned that Russia\u2019s only border with North Korea runs along a river in Primorsky Krai, and the region also happens to be Kim Jong\u2011il\u2019s birthplace \u2013 talk about a geopolitical cocktail!",
+  "next": "I want to dive into the history of the Aigun and Beijing treaties that reshaped the Sino\u2011Russian border.",
+  "brains": [
+   "groq",
+   "groq"
+  ],
+  "posted": false,
+  "file": "notes/2027-01-02-1520-primorsky-krai.md"
  }
 ]
